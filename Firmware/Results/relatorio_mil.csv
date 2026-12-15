@@ -1,0 +1,162 @@
+Cenario,Criterio,Esperado,Obtido,Status
+01_nominal,Saidas finitas e flags binarias,"Sem NaN/Inf; flags 0 ou 1",Validacao de todas as amostras,PASS
+01_nominal,Permissao de injecao,"Igual a referencia em todas as amostras",0 divergencias,PASS
+01_nominal,Largura calculada (Alpha-N + dead time),"Erro <= 1 us",0 us,PASS
+01_nominal,Pedido de pulso por captura valida,"Zero divergencias",0 divergencias,PASS
+01_nominal,Inibicao quando desabilitada,"PW=0 e fire=0 quando enable=0",0 violacoes,PASS
+01_nominal,Limite absoluto do pulso,"0 <= PW <= 5000 us",max 1700 us,PASS
+01_nominal,Filtro TPS e validade,"Erro <= 1e-6 ponto percentual; flag exata",0 pp; 0 flags diferentes,PASS
+01_nominal,Rotacao nominal,"3600 RPM +/- 1 RPM; diag=0",erro max 0.0719986 RPM,PASS
+01_nominal,Sincronizacao inicial,"Nenhum pulso antes de 0.083 s",0 pulsos,PASS
+01_nominal,Operacao nominal,"Pulsos presentes e enable ativo",51 pulsos,PASS
+01_nominal,Periodo dos pedidos,"16.667 ms +/- 1.01 ms (quantizacao MIL)",media 16.660 ms,PASS
+02_desarmada,Saidas finitas e flags binarias,"Sem NaN/Inf; flags 0 ou 1",Validacao de todas as amostras,PASS
+02_desarmada,Permissao de injecao,"Igual a referencia em todas as amostras",0 divergencias,PASS
+02_desarmada,Largura calculada (Alpha-N + dead time),"Erro <= 1 us",0 us,PASS
+02_desarmada,Pedido de pulso por captura valida,"Zero divergencias",0 divergencias,PASS
+02_desarmada,Inibicao quando desabilitada,"PW=0 e fire=0 quando enable=0",0 violacoes,PASS
+02_desarmada,Limite absoluto do pulso,"0 <= PW <= 5000 us",max 0 us,PASS
+02_desarmada,Filtro TPS e validade,"Erro <= 1e-6 ponto percentual; flag exata",0 pp; 0 flags diferentes,PASS
+02_desarmada,RPM continua valido com ARM=0,"3600 RPM +/- 1 RPM; diag=0",erro max 0.0719986 RPM,PASS
+02_desarmada,ARM=0,"Nenhum pulso, enable=0, PW=0",0 pulsos,PASS
+03_tps_falha_hall,Saidas finitas e flags binarias,"Sem NaN/Inf; flags 0 ou 1",Validacao de todas as amostras,PASS
+03_tps_falha_hall,Permissao de injecao,"Igual a referencia em todas as amostras",0 divergencias,PASS
+03_tps_falha_hall,Largura calculada (Alpha-N + dead time),"Erro <= 1 us",0 us,PASS
+03_tps_falha_hall,Pedido de pulso por captura valida,"Zero divergencias",0 divergencias,PASS
+03_tps_falha_hall,Inibicao quando desabilitada,"PW=0 e fire=0 quando enable=0",0 violacoes,PASS
+03_tps_falha_hall,Limite absoluto do pulso,"0 <= PW <= 5000 us",max 1700 us,PASS
+03_tps_falha_hall,Filtro TPS e validade,"Erro <= 1e-6 ponto percentual; flag exata",0 pp; 0 flags diferentes,PASS
+03_tps_falha_hall,RPM durante falha TPS,"3600 RPM +/- 1 RPM; diag=0",erro max 0.0719986 RPM,PASS
+03_tps_falha_hall,Corte por TPS fora da faixa,"enable=0, fire=0 e PW=0",0 violacoes,PASS
+03_tps_falha_hall,Recuperacao TPS,"Pulsos apos 0.30 s",8 pulsos,PASS
+03_tps_falha_hall,Timeout Hall - permissao e PW zerados,"enable=0, fire=0 e PW=0",0 violacoes,PASS
+03_tps_falha_hall,Perda Hall,"Nenhum novo pulso apos ultima captura",ultima captura observada 0.434 s,PASS
+03_tps_falha_hall,Rotacao apos timeout,"RPM=0 e diagnostico invalido",max 0.000 RPM,PASS
+04_tps_varredura,Saidas finitas e flags binarias,"Sem NaN/Inf; flags 0 ou 1",Validacao de todas as amostras,PASS
+04_tps_varredura,Permissao de injecao,"Igual a referencia em todas as amostras",0 divergencias,PASS
+04_tps_varredura,Largura calculada (Alpha-N + dead time),"Erro <= 1 us",0 us,PASS
+04_tps_varredura,Pedido de pulso por captura valida,"Zero divergencias",0 divergencias,PASS
+04_tps_varredura,Inibicao quando desabilitada,"PW=0 e fire=0 quando enable=0",0 violacoes,PASS
+04_tps_varredura,Limite absoluto do pulso,"0 <= PW <= 5000 us",max 2550 us,PASS
+04_tps_varredura,Filtro TPS e validade,"Erro <= 1e-6 ponto percentual; flag exata",0 pp; 0 flags diferentes,PASS
+04_tps_varredura,TPS 0% - regime,"Erro <= 0.0269 pp",0.00000 pp,PASS
+04_tps_varredura,TPS 10% - regime,"Erro <= 0.0269 pp",0.00339 pp,PASS
+04_tps_varredura,TPS 20% - regime,"Erro <= 0.0269 pp",0.00678 pp,PASS
+04_tps_varredura,TPS 30% - regime,"Erro <= 0.0269 pp",0.01017 pp,PASS
+04_tps_varredura,TPS 40% - regime,"Erro <= 0.0269 pp",0.01355 pp,PASS
+04_tps_varredura,TPS 50% - regime,"Erro <= 0.0269 pp",0.01694 pp,PASS
+04_tps_varredura,TPS 60% - regime,"Erro <= 0.0269 pp",0.01355 pp,PASS
+04_tps_varredura,TPS 70% - regime,"Erro <= 0.0269 pp",0.01017 pp,PASS
+04_tps_varredura,TPS 80% - regime,"Erro <= 0.0269 pp",0.00678 pp,PASS
+04_tps_varredura,TPS 90% - regime,"Erro <= 0.0269 pp",0.00339 pp,PASS
+04_tps_varredura,TPS 100% - regime,"Erro <= 0.0269 pp",0.00000 pp,PASS
+04_tps_varredura,RPM durante varredura TPS,"3600 RPM +/- 1 RPM; diag=0",erro max 0.0719986 RPM,PASS
+05_tps_degrau,Saidas finitas e flags binarias,"Sem NaN/Inf; flags 0 ou 1",Validacao de todas as amostras,PASS
+05_tps_degrau,Permissao de injecao,"Igual a referencia em todas as amostras",0 divergencias,PASS
+05_tps_degrau,Largura calculada (Alpha-N + dead time),"Erro <= 1 us",0 us,PASS
+05_tps_degrau,Pedido de pulso por captura valida,"Zero divergencias",0 divergencias,PASS
+05_tps_degrau,Inibicao quando desabilitada,"PW=0 e fire=0 quando enable=0",0 violacoes,PASS
+05_tps_degrau,Limite absoluto do pulso,"0 <= PW <= 5000 us",max 2190 us,PASS
+05_tps_degrau,Filtro TPS e validade,"Erro <= 1e-6 ponto percentual; flag exata",0 pp; 0 flags diferentes,PASS
+05_tps_degrau,Tempo de resposta 90% do TPS,"Erro <= 1 ms vs filtro discreto",obtido 14.000 ms; esperado 14.000 ms,PASS
+05_tps_degrau,Resposta monotona do TPS,"Sem reducao apos degrau positivo",min delta 0 pp,PASS
+06_rpm_varredura,Saidas finitas e flags binarias,"Sem NaN/Inf; flags 0 ou 1",Validacao de todas as amostras,PASS
+06_rpm_varredura,Permissao de injecao,"Igual a referencia em todas as amostras",0 divergencias,PASS
+06_rpm_varredura,Largura calculada (Alpha-N + dead time),"Erro <= 1 us",0 us,PASS
+06_rpm_varredura,Pedido de pulso por captura valida,"Zero divergencias",0 divergencias,PASS
+06_rpm_varredura,Inibicao quando desabilitada,"PW=0 e fire=0 quando enable=0",0 violacoes,PASS
+06_rpm_varredura,Limite absoluto do pulso,"0 <= PW <= 5000 us",max 1900 us,PASS
+06_rpm_varredura,Filtro TPS e validade,"Erro <= 1e-6 ponto percentual; flag exata",0 pp; 0 flags diferentes,PASS
+06_rpm_varredura,Patamar 120 RPM,"120 RPM +/- 1 RPM; diag=0",erro max 0 RPM,PASS
+06_rpm_varredura,Patamar 300 RPM,"300 RPM +/- 1 RPM; diag=0",erro max 0 RPM,PASS
+06_rpm_varredura,Patamar 1000 RPM,"1000 RPM +/- 1 RPM; diag=0",erro max 0 RPM,PASS
+06_rpm_varredura,Patamar 2000 RPM,"2000 RPM +/- 1 RPM; diag=0",erro max 0 RPM,PASS
+06_rpm_varredura,Patamar 3000 RPM,"3000 RPM +/- 1 RPM; diag=0",erro max 0 RPM,PASS
+06_rpm_varredura,Patamar 3600 RPM,"3600 RPM +/- 1 RPM; diag=0",erro max 0.0719986 RPM,PASS
+06_rpm_varredura,Patamar 3900 RPM,"3900 RPM +/- 1 RPM; diag=0",erro max 0.0974976 RPM,PASS
+07_interpolacao,Saidas finitas e flags binarias,"Sem NaN/Inf; flags 0 ou 1",Validacao de todas as amostras,PASS
+07_interpolacao,Permissao de injecao,"Igual a referencia em todas as amostras",0 divergencias,PASS
+07_interpolacao,Largura calculada (Alpha-N + dead time),"Erro <= 1 us",0 us,PASS
+07_interpolacao,Pedido de pulso por captura valida,"Zero divergencias",0 divergencias,PASS
+07_interpolacao,Inibicao quando desabilitada,"PW=0 e fire=0 quando enable=0",0 violacoes,PASS
+07_interpolacao,Limite absoluto do pulso,"0 <= PW <= 5000 us",max 1592 us,PASS
+07_interpolacao,Filtro TPS e validade,"Erro <= 1e-6 ponto percentual; flag exata",0 pp; 0 flags diferentes,PASS
+07_interpolacao,RPM fora dos nos,"1750 RPM +/- 1 RPM; diag=0",erro max 0.0145832 RPM,PASS
+07_interpolacao,TPS fora dos nos,"42% +/- 0.0500 pp",media 41.9858%,PASS
+07_interpolacao,Interpolacao bilinear em operacao,"PW de referencia e pedidos presentes",PW medio 1592.000 us; 17 pulsos,PASS
+08_sobrerrotacao,Saidas finitas e flags binarias,"Sem NaN/Inf; flags 0 ou 1",Validacao de todas as amostras,PASS
+08_sobrerrotacao,Permissao de injecao,"Igual a referencia em todas as amostras",0 divergencias,PASS
+08_sobrerrotacao,Largura calculada (Alpha-N + dead time),"Erro <= 1 us",0 us,PASS
+08_sobrerrotacao,Pedido de pulso por captura valida,"Zero divergencias",0 divergencias,PASS
+08_sobrerrotacao,Inibicao quando desabilitada,"PW=0 e fire=0 quando enable=0",0 violacoes,PASS
+08_sobrerrotacao,Limite absoluto do pulso,"0 <= PW <= 5000 us",max 1700 us,PASS
+08_sobrerrotacao,Filtro TPS e validade,"Erro <= 1e-6 ponto percentual; flag exata",0 pp; 0 flags diferentes,PASS
+08_sobrerrotacao,RPM antes da sobrerrotacao,"3600 RPM +/- 1 RPM; diag=0",erro max 0.0719986 RPM,PASS
+08_sobrerrotacao,Corte por sobrerrotacao,"enable=0, fire=0 e PW=0",0 violacoes,PASS
+08_sobrerrotacao,Rejeicao de periodo curto,"RPM invalido durante 6000 RPM",max 0.00 RPM,PASS
+08_sobrerrotacao,Nova sincronizacao apos sobrerrotacao,"3600 RPM +/- 1 RPM; diag=0",erro max 0.0719986 RPM,PASS
+08_sobrerrotacao,Recuperacao da injecao,"Pulsos apos recuperacao",14 pulsos,PASS
+09_overflow_tim2,Saidas finitas e flags binarias,"Sem NaN/Inf; flags 0 ou 1",Validacao de todas as amostras,PASS
+09_overflow_tim2,Permissao de injecao,"Igual a referencia em todas as amostras",0 divergencias,PASS
+09_overflow_tim2,Largura calculada (Alpha-N + dead time),"Erro <= 1 us",0 us,PASS
+09_overflow_tim2,Pedido de pulso por captura valida,"Zero divergencias",0 divergencias,PASS
+09_overflow_tim2,Inibicao quando desabilitada,"PW=0 e fire=0 quando enable=0",0 violacoes,PASS
+09_overflow_tim2,Limite absoluto do pulso,"0 <= PW <= 5000 us",max 1700 us,PASS
+09_overflow_tim2,Filtro TPS e validade,"Erro <= 1e-6 ponto percentual; flag exata",0 pp; 0 flags diferentes,PASS
+09_overflow_tim2,Overflow realmente exercitado,"Uma passagem por 2^32",1 wraps,PASS
+09_overflow_tim2,Continuidade RPM atraves do wrap,"3600 RPM +/- 1 RPM; diag=0",erro max 0.0719986 RPM,PASS
+09_overflow_tim2,Captura atravessa overflow,"CCR cruza zero uma vez apos inicio",1 wraps CCR,PASS
+09_overflow_tim2,Injecao apos wrap,"Pulsos antes e depois",1 / 23,PASS
+10_overrun,Saidas finitas e flags binarias,"Sem NaN/Inf; flags 0 ou 1",Validacao de todas as amostras,PASS
+10_overrun,Permissao de injecao,"Igual a referencia em todas as amostras",0 divergencias,PASS
+10_overrun,Largura calculada (Alpha-N + dead time),"Erro <= 1 us",0 us,PASS
+10_overrun,Pedido de pulso por captura valida,"Zero divergencias",0 divergencias,PASS
+10_overrun,Inibicao quando desabilitada,"PW=0 e fire=0 quando enable=0",0 violacoes,PASS
+10_overrun,Limite absoluto do pulso,"0 <= PW <= 5000 us",max 1700 us,PASS
+10_overrun,Filtro TPS e validade,"Erro <= 1e-6 ponto percentual; flag exata",0 pp; 0 flags diferentes,PASS
+10_overrun,Corte e ressincronizacao apos overrun,"enable=0, fire=0 e PW=0",0 violacoes,PASS
+10_overrun,Diagnostico overrun,"Codigo 4 no instante de overrun",codigo 4,PASS
+10_overrun,RPM recuperado apos overrun,"3600 RPM +/- 1 RPM; diag=0",erro max 0.0719986 RPM,PASS
+10_overrun,Injecao recuperada,"Pulsos apos nova sincronizacao",28 pulsos,PASS
+11_adc_status,Saidas finitas e flags binarias,"Sem NaN/Inf; flags 0 ou 1",Validacao de todas as amostras,PASS
+11_adc_status,Permissao de injecao,"Igual a referencia em todas as amostras",0 divergencias,PASS
+11_adc_status,Largura calculada (Alpha-N + dead time),"Erro <= 1 us",0 us,PASS
+11_adc_status,Pedido de pulso por captura valida,"Zero divergencias",0 divergencias,PASS
+11_adc_status,Inibicao quando desabilitada,"PW=0 e fire=0 quando enable=0",0 violacoes,PASS
+11_adc_status,Limite absoluto do pulso,"0 <= PW <= 5000 us",max 1700 us,PASS
+11_adc_status,Filtro TPS e validade,"Erro <= 1e-6 ponto percentual; flag exata",0 pp; 0 flags diferentes,PASS
+11_adc_status,Corte por status ADC invalido,"enable=0, fire=0 e PW=0",0 violacoes,PASS
+11_adc_status,Flag TPS valida,"TPS_valid=0 durante status ADC=1",60 amostras invalidas,PASS
+11_adc_status,RPM durante falha de conversao,"3600 RPM +/- 1 RPM; diag=0",erro max 0.0719986 RPM,PASS
+11_adc_status,Recuperacao ADC,"Pulsos apos status normal",30 pulsos,PASS
+12_sem_hall,Saidas finitas e flags binarias,"Sem NaN/Inf; flags 0 ou 1",Validacao de todas as amostras,PASS
+12_sem_hall,Permissao de injecao,"Igual a referencia em todas as amostras",0 divergencias,PASS
+12_sem_hall,Largura calculada (Alpha-N + dead time),"Erro <= 1 us",0 us,PASS
+12_sem_hall,Pedido de pulso por captura valida,"Zero divergencias",0 divergencias,PASS
+12_sem_hall,Inibicao quando desabilitada,"PW=0 e fire=0 quando enable=0",0 violacoes,PASS
+12_sem_hall,Limite absoluto do pulso,"0 <= PW <= 5000 us",max 0 us,PASS
+12_sem_hall,Filtro TPS e validade,"Erro <= 1e-6 ponto percentual; flag exata",0 pp; 0 flags diferentes,PASS
+12_sem_hall,Sem Hall desde o inicio,"enable=0, fire=0 e PW=0",0 violacoes,PASS
+12_sem_hall,RPM sem Hall,"RPM=0 em todo o ensaio",max 0 RPM,PASS
+13_pw_max,Saidas finitas e flags binarias,"Sem NaN/Inf; flags 0 ou 1",Validacao de todas as amostras,PASS
+13_pw_max,Permissao de injecao,"Igual a referencia em todas as amostras",0 divergencias,PASS
+13_pw_max,Largura calculada (Alpha-N + dead time),"Erro <= 1 us",0 us,PASS
+13_pw_max,Pedido de pulso por captura valida,"Zero divergencias",0 divergencias,PASS
+13_pw_max,Inibicao quando desabilitada,"PW=0 e fire=0 quando enable=0",0 violacoes,PASS
+13_pw_max,Limite absoluto do pulso,"0 <= PW <= 5000 us",max 0 us,PASS
+13_pw_max,Filtro TPS e validade,"Erro <= 1e-6 ponto percentual; flag exata",0 pp; 0 flags diferentes,PASS
+13_pw_max,Sensores RPM validos,"3600 RPM +/- 1 RPM; diag=0",erro max 0.0719986 RPM,PASS
+13_pw_max,TPS valido,"TPS_valid=1 no regime",0 invalidas,PASS
+13_pw_max,Rejeicao da largura fora do limite,"enable=0, fire=0 e PW=0",0 violacoes,PASS
+13_pw_max,Limite superior exercitado,"PW solicitado > max",min 1700.27 > limite 850.00 us,PASS
+14_pw_min,Saidas finitas e flags binarias,"Sem NaN/Inf; flags 0 ou 1",Validacao de todas as amostras,PASS
+14_pw_min,Permissao de injecao,"Igual a referencia em todas as amostras",0 divergencias,PASS
+14_pw_min,Largura calculada (Alpha-N + dead time),"Erro <= 1 us",0 us,PASS
+14_pw_min,Pedido de pulso por captura valida,"Zero divergencias",0 divergencias,PASS
+14_pw_min,Inibicao quando desabilitada,"PW=0 e fire=0 quando enable=0",0 violacoes,PASS
+14_pw_min,Limite absoluto do pulso,"0 <= PW <= 5000 us",max 0 us,PASS
+14_pw_min,Filtro TPS e validade,"Erro <= 1e-6 ponto percentual; flag exata",0 pp; 0 flags diferentes,PASS
+14_pw_min,Sensores RPM validos,"3600 RPM +/- 1 RPM; diag=0",erro max 0.0719986 RPM,PASS
+14_pw_min,TPS valido,"TPS_valid=1 no regime",0 invalidas,PASS
+14_pw_min,Rejeicao da largura fora do limite,"enable=0, fire=0 e PW=0",0 violacoes,PASS
+14_pw_min,Limite inferior exercitado,"PW solicitado < min",max 1700.27 < limite 1801.00 us,PASS

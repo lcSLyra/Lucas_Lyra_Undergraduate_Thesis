@@ -1,0 +1,15 @@
+Cenario,PASS,FAIL,ERROR,Resultado
+01_nominal,11,0,0,PASS
+02_desarmada,9,0,0,PASS
+03_tps_falha_hall,13,0,0,PASS
+04_tps_varredura,19,0,0,PASS
+05_tps_degrau,9,0,0,PASS
+06_rpm_varredura,14,0,0,PASS
+07_interpolacao,10,0,0,PASS
+08_sobrerrotacao,12,0,0,PASS
+09_overflow_tim2,11,0,0,PASS
+10_overrun,11,0,0,PASS
+11_adc_status,11,0,0,PASS
+12_sem_hall,9,0,0,PASS
+13_pw_max,11,0,0,PASS
+14_pw_min,11,0,0,PASS
