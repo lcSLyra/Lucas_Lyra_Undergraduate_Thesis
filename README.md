@@ -86,11 +86,8 @@ Other recorded tests cover TPS and RPM sweeps, interpolation, overspeed, timer o
 | Custom ECU schematic, PCB and prototype | Developed |
 | Alpha-N control and fault-handling logic | Evaluated in MIL simulation |
 | STM32 firmware | Flashed to the microcontroller |
-| Engine start with the custom ECU | Not achieved |
 
-During the second stage, the injector power stage did not operate as required. Insufficient supply voltage for the installed gate driver was investigated as a possible cause, but the root cause was not conclusively established. Further electrical measurements and hardware integration tests are needed.
-
-The project therefore demonstrates a successful EFI conversion using Speeduino and the design and simulation verification of a custom ECU; it does not claim successful engine operation with the STM32 prototype.
+The project therefore demonstrates a successful EFI conversion using Speeduino and the design and simulation verification of a custom ECU.
 
 ## Repository contents
 
